@@ -10062,6 +10062,26 @@ the data type to be specified explicitly with each piece of data.</p>
     </pre>
   </aside>
 
+  <aside class="example informative" title="A null JSON-LD document">
+    <p>Input:</p>
+    <pre class="compacted input" data-transform="updateExample">
+    <!--
+    null
+    -->
+    </pre>
+    <p>The <a data-cite="JSON-LD11-API#expansion-algorithm">Expansion Algorithm</a>
+      returns <a>null</a> for this document. The
+      <a data-cite="JSON-LD11-API#dom-jsonldprocessor-expand">public expansion procedure</a>
+      converts this result to an empty <a>array</a>.</p>
+    <p>Expansion result:</p>
+    <pre class="expanded result" data-transform="updateExample"
+         data-result-for="A null JSON-LD document-compacted">
+    <!--
+    []
+    -->
+    </pre>
+  </aside>
+
   <p><a href="#application-ld-json">JSON-LD's media type</a> defines a
     <code>profile</code> parameter which can be used to signal or request
     <dfn>expanded document form</dfn>. The profile URI identifying
@@ -11789,26 +11809,6 @@ the data type to be specified explicitly with each piece of data.</p>
     a <a>map</a> consisting of only
     the <a>entries</a> <code>@context</code> and/or <code>@graph</code>,
     or an <a>array</a> of zero or more <a>node objects</a>.</p>
-
-  <aside class="example informative" title="A null JSON-LD document">
-    <p>Input:</p>
-    <pre class="compacted input" data-transform="updateExample">
-    <!--
-    null
-    -->
-    </pre>
-    <p>The <a data-cite="JSON-LD11-API#expansion-algorithm">Expansion Algorithm</a>
-      returns <a>null</a> for this document. The
-      <a data-cite="JSON-LD11-API#dom-jsonldprocessor-expand">public expansion procedure</a>
-      converts this result to an empty <a>array</a>.</p>
-    <p>Expansion result:</p>
-    <pre class="expanded result" data-transform="updateExample"
-         data-result-for="A null JSON-LD document-compacted">
-    <!--
-    []
-    -->
-    </pre>
-  </aside>
 
   <p>In contrast to JSON, in JSON-LD the keys in <a data-lt="JSON object">objects</a>
     MUST be unique.</p>
