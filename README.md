@@ -20,6 +20,8 @@ Editorial changes that improve the readability of the spec or correct spelling o
 
 Please read [CONTRIBUTING.md](CONTRIBUTING.md), about licensing contributions.
 
+If you use AI tools to prepare contributions, please read [Use of Large Language Models in Standards Work](https://www.w3.org/TR/llms-standards/).
+
 ## Images
 The following images are maintained on Google Drive using Google Draw:
 * https://docs.google.com/drawings/d/1_bRm1d9hTTqAqv5q8KEBzI47HxAUrbceA0EE5APh8hA/edit?usp=sharing
