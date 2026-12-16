@@ -10062,6 +10062,30 @@ the data type to be specified explicitly with each piece of data.</p>
     </pre>
   </aside>
 
+  <p>For a document consisting of <a>null</a>, the
+    <a data-cite="JSON-LD11-API#expansion-algorithm">Expansion Algorithm</a>
+    returns <a>null</a>. The
+    <a data-cite="JSON-LD11-API#dom-jsonldprocessor-expand">public expansion procedure</a>
+    converts this result to an empty <a>array</a>.</p>
+
+  <aside class="example ds-selector-tabs" title="A null JSON-LD document">
+    <div class="selectors">
+      <button class="selected" data-selects="compacted">Compacted (Input)</button>
+      <button data-selects="expanded">Expanded (Result)</button>
+    </div>
+    <pre class="compacted input selected" data-transform="updateExample">
+    <!--
+    null
+    -->
+    </pre>
+    <pre class="expanded result" data-transform="updateExample"
+         data-result-for="A null JSON-LD document-compacted">
+    <!--
+    []
+    -->
+    </pre>
+  </aside>
+
   <p><a href="#application-ld-json">JSON-LD's media type</a> defines a
     <code>profile</code> parameter which can be used to signal or request
     <dfn>expanded document form</dfn>. The profile URI identifying
@@ -11785,7 +11809,7 @@ the data type to be specified explicitly with each piece of data.</p>
       in the <a>JSON-LD internal representation</a> that is equivalent to
       valid <a data-cite="RFC8259#section-2">JSON text</a></span>.</p>
 
-  <p>A <a>JSON-LD document</a> MUST be a single <a>node object</a>,
+  <p>A <a>JSON-LD document</a> MUST be <a>null</a>, a single <a>node object</a>,
     a <a>map</a> consisting of only
     the <a>entries</a> <code>@context</code> and/or <code>@graph</code>,
     or an <a>array</a> of zero or more <a>node objects</a>.</p>
