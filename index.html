@@ -5313,8 +5313,8 @@ the data type to be specified explicitly with each piece of data.</p>
 
     # Note that this version preserves the base direction using a datatype.
     [
-      ex:title ****"HTML و CSS: تصميم و إنشاء مواقع الويب"^^i18n:ar-EG_rtl****;
-      ex:publisher ****"مكتبة"^^i18n:ar-EG_rtl****
+      ex:title ****"HTML و CSS: تصميم و إنشاء مواقع الويب"^^i18n:ar-eg_rtl****;
+      ex:publisher ****"مكتبة"^^i18n:ar-eg_rtl****
     ] .
     -->
     </pre>
@@ -5326,17 +5326,18 @@ the data type to be specified explicitly with each piece of data.</p>
          data-to-rdf>
     <!--
     @prefix ex: <http://example.org/> .
+    @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 
     # Note that this version preserves the base direction using a bnode structure.
     [
       ex:title ****[
-        rdf:value "HTML و CSS: تصميم و إنشاء مواقع الويب",
-        rdf:language "ar-EG",
+        rdf:value "HTML و CSS: تصميم و إنشاء مواقع الويب";
+        rdf:language "ar-eg";
         rdf:direction "rtl"
       ]****;
       ex:publisher ****[
-        rdf:value "مكتبة",
-        rdf:language "ar-EG",
+        rdf:value "مكتبة";
+        rdf:language "ar-eg";
         rdf:direction "rtl"
       ]****
     ] .
@@ -12935,7 +12936,7 @@ the data type to be specified explicitly with each piece of data.</p>
     <p>For improved interoperability, the <a>language tag</a> is normalized to
       lower case when creating the datatype IRI.</p>
 
-    <p>The following example shows two statements with literal values of `i18n:ar-EG_rtl`,
+    <p>The following example shows two statements with literal values of `i18n:ar-eg_rtl`,
       which encodes the language tag `ar-EG` and the base direction `rtl`.</p>
     <pre class="turtle-dt nohighlight"
          data-content-type="text/turtle"
@@ -12994,17 +12995,18 @@ the data type to be specified explicitly with each piece of data.</p>
          data-to-rdf>
     <!--
     @prefix ex: <http://example.org/> .
+    @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 
     # Note that this version preserves the base direction using a bnode structure.
     [
       ex:title ****[
-        rdf:value "HTML و CSS: تصميم و إنشاء مواقع الويب",
-        rdf:language "ar-eg",
+        rdf:value "HTML و CSS: تصميم و إنشاء مواقع الويب";
+        rdf:language "ar-eg";
         rdf:direction "rtl"
       ]****;
       ex:publisher ****[
-        rdf:value "مكتبة",
-        rdf:language "ar-eg",
+        rdf:value "مكتبة";
+        rdf:language "ar-eg";
         rdf:direction "rtl"
       ]****
     ] .
